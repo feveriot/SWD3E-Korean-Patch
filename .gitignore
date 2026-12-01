@@ -1,0 +1,10 @@
+*.dat
+*.exe
+*.ttf
+*.otf
+*.bin
+*.zip
+*.png
+01_원본백업/
+02_시험패치/
+__pycache__/
