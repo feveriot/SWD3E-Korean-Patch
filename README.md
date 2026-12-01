@@ -1,7 +1,16 @@
-# 헌원검 삼 외전 천지흔 Xuan-Yuan Sword: The Scar of Sky — 한국어 패치
+# 헌원검 3 외전 천지흔 軒轅劍參外傳 天之痕 — 한국어 패치
 
-헌원검 삼 외전 천지흔(軒轅劍參外傳 天之痕, Steam appid 1638220) 비공식 한국어 패치.
+헌원검 3 외전 천지흔(軒轅劍參外傳 天之痕, Xuan-Yuan Sword: The Scar of Sky) Steam판 비공식 한국어 패치.
+Steam: https://store.steampowered.com/app/1638220/
 중문 번체 원문 기준 번역, 중국 무협풍 문체.
+
+## 받기·설치
+1. [Releases](../../releases)에서 `SWD3E_KoreanPatch_v*.zip`을 받습니다.
+2. 게임을 끄고 zip을 게임 폴더(`swd3e.exe`가 있는 곳, 예: `...\steamapps\common\SWD3E`)에 풉니다.
+3. `KoreanPatch_Install.bat` 실행 (원본은 `KoreanPatch\backup`에 자동 보관)
+4. 게임 실행. 게임 언어가 번체·간체 어느 쪽이어도 한글로 나옵니다. 새 게임으로 시작을 권합니다.
+
+제거: `KoreanPatch_Uninstall.bat` (또는 Steam '게임 파일 무결성 확인')
 
 ## 진행 상황
 - 대사 9,794줄 전체 번역 (talk1~4)
@@ -29,7 +38,7 @@
 ## 저장소 구성
 - `translation/` 번역 정본(TSV), 메뉴 문자열, 용어집, 한글 코드 배정표
 - `tools/` 빌드 스크립트 (게임 원본 파일 필요, 작업 폴더 `SWD3E_Korean_Localization` 구조 기준: 03_원문=translation의 TSV, 04_번역=translation의 txt·md)
-- `installer/` 적용·복구 배치 파일
+- `installer/` 설치·제거 스크립트와 배포용 안내문
 - `docs/WORKLOG.md` 작업 기록
 
 게임 원본 데이터와 빌드 결과물(.dat, .exe, 이미지, 글꼴)은 저장소에 넣지 않았습니다.

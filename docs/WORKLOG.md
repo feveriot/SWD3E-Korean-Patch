@@ -224,3 +224,7 @@
 - 편의성설정.bat/ps1은 안내 문구만 남김
 
 - 2026-11-30 23:43 타이틀 메뉴 1653 符鬼小屋(Ghost.exe 데스크톱 펫 실행) 이름을 "부귀 키우기"로
+
+- 2026-12-01 깃허브 공개: https://github.com/feveriot/SWD3E-Korean-Patch (main 385a9f3) — 번역 TSV·메뉴 문자열·용어집·한글 코드표·빌드 도구·작업 기록. 게임 데이터·exe·이미지·글꼴 제외
+
+- 2026-12-01 깃허브 공개: https://github.com/feveriot/SWD3E-Korean-Patch (번역 TSV·용어집·빌드 도구·작업 기록, 게임 데이터 제외)
