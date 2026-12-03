@@ -1,4 +1,4 @@
-﻿헌원검 3 외전 천지흔 軒轅劍參外傳 天之痕 (Steam판) 한국어 패치 v1.0
+﻿헌원검 3 외전 천지흔 軒轅劍參外傳 天之痕 (Steam판) 한국어 패치 v1.1
 Steam: https://store.steampowered.com/app/1638220/
 GitHub: https://github.com/feveriot/SWD3E-Korean-Patch
 
@@ -17,14 +17,17 @@ KoreanPatch_Uninstall.bat 실행 (설치 때 KoreanPatch\backup 에 만든 원�
 [내용]
 - 대사 전체 (talk1~4.dat), 인물·아이템·술법 이름과 아이템 설명 (mon.dat)
 - 메뉴·전투·상점·설정 문자열 (zh-Hant / zh-Hans StringDB.txt)
-- 저장·불러오기 화면 지명 (maps.dat, 한자음 표기)
+- 저장·불러오기 화면 지명, 물품·호가·술법 설명줄 (maps.dat)
 - 메뉴 버튼·탭 그림 글자 (Resource\*.png)
 - 한글 글꼴: Noto Sans CJK (SIL Open Font License 1.1, KoreanPatch\License 참고)
-- 게임 안 편의 기능 (swd3e.exe, 필드에서 누름)
-    F6  필드 전투 조우율: 보통 → 4배 → 1/2 → 없음
-    F7  전투 획득 은냥: 보통 → 2배 → 4배
-    F8  전투 획득 경험치: 보통 → 2배 → 4배
+- 게임 안 편의 기능 (swd3e.exe, 키를 누르면 화면에 설정이 약 3초 표시)
+    F6   필드 전투 조우율: 보통 → 4배 → 1/2 → 없음
+    F7   전투 획득 은냥: 보통 → 2배 → 4배
+    F9   게임 속도(이동·전투·연출): 보통 → 2배 → 4배
+    F10  전투 획득 경험치: 보통 → 2배 → 4배
   설정은 저장되지 않으며 실행할 때마다 보통으로 시작합니다.
+  F8은 게임 원래의 일시정지 키입니다.
+  게임 속도 4배를 위해 수직동기를 껐습니다(화면 찢어짐이 보일 수 있음).
 - 그 밖에: 시작 로고 생략, 대사 즉시 표시, WASD 이동
 - 중문 번체 원문 기준, 중국 무협풍 번역
 
